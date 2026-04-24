@@ -1,0 +1,31 @@
+{"timestamp":"2026-04-24T16:57:29.406834Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":209}
+{"timestamp":"2026-04-24T16:57:29.409201Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/etl_engineer_challenge.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-04-24T16:57:29.430579Z","level":"warning","event":"The `airflow.decorators.dag` attribute is deprecated. Please use `'airflow.sdk.dag'`.","category":"UserWarning","filename":"/opt/airflow/dags/etl_engineer_challenge.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-24T16:57:29.430755Z","level":"warning","event":"The `airflow.decorators.task` attribute is deprecated. Please use `'airflow.sdk.task'`.","category":"UserWarning","filename":"/opt/airflow/dags/etl_engineer_challenge.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-04-24T16:57:29.816771Z","level":"info","event":"[LOAD] Filas raw: 10000 | Columnas: ['id', 'name', 'company_id', 'amount', 'status', 'created_at', 'paid_at']","logger":"task.stdout"}
+{"timestamp":"2026-04-24T16:57:29.855515Z","level":"info","event":"[CLEAN] Duplicados eliminados: 0","logger":"task.stdout"}
+{"timestamp":"2026-04-24T16:57:29.858884Z","level":"info","event":"[CLEAN] Filas con id nulo descartadas: 3","logger":"task.stdout"}
+{"timestamp":"2026-04-24T16:57:29.905909Z","level":"info","event":"[TRANSFORM] Filas finales: 9997","logger":"task.stdout"}
+{"timestamp":"2026-04-24T16:57:29.907634Z","level":"info","event":"shape: (3, 15)","logger":"task.stdout"}
+{"timestamp":"2026-04-24T16:57:29.908017Z","level":"info","event":"┌────────────┬────────────┬───────────┬────────┬───┬───────────┬───────────┬───────────┬───────────┐","logger":"task.stdout"}
+{"timestamp":"2026-04-24T16:57:29.908335Z","level":"info","event":"│ id         ┆ name       ┆ company_i ┆ amount ┆ … ┆ total_amo ┆ avg_amoun ┆ tx_count_ ┆ total_amo │","logger":"task.stdout"}
+{"timestamp":"2026-04-24T16:57:29.908588Z","level":"info","event":"│ ---        ┆ ---        ┆ d         ┆ ---    ┆   ┆ unt_by_na ┆ t_by_name ┆ by_month  ┆ unt_by_mo │","logger":"task.stdout"}
+{"timestamp":"2026-04-24T16:57:29.908818Z","level":"info","event":"│ str        ┆ str        ┆ ---       ┆ f64    ┆   ┆ me        ┆ ---       ┆ ---       ┆ nth       │","logger":"task.stdout"}
+{"timestamp":"2026-04-24T16:57:29.909046Z","level":"info","event":"│            ┆            ┆ str       ┆        ┆   ┆ ---       ┆ f64       ┆ u32       ┆ ---       │","logger":"task.stdout"}
+{"timestamp":"2026-04-24T16:57:29.909320Z","level":"info","event":"│            ┆            ┆           ┆        ┆   ┆ f64       ┆           ┆           ┆ f64       │","logger":"task.stdout"}
+{"timestamp":"2026-04-24T16:57:29.909683Z","level":"info","event":"╞════════════╪════════════╪═══════════╪════════╪═══╪═══════════╪═══════════╪═══════════╪═══════════╡","logger":"task.stdout"}
+{"timestamp":"2026-04-24T16:57:29.909977Z","level":"info","event":"│ 551a214cfd ┆ mipasajefy ┆ cbf1c8b09 ┆ 89.7   ┆ … ┆ inf       ┆ inf       ┆ 2069      ┆ 384921.26 │","logger":"task.stdout"}
+{"timestamp":"2026-04-24T16:57:29.910239Z","level":"info","event":"│ 2e73fff1b0 ┆            ┆ cd5b54941 ┆        ┆   ┆           ┆           ┆           ┆           │","logger":"task.stdout"}
+{"timestamp":"2026-04-24T16:57:29.910525Z","level":"info","event":"│ cc329df95a ┆            ┆ 6d49d220a ┆        ┆   ┆           ┆           ┆           ┆           │","logger":"task.stdout"}
+{"timestamp":"2026-04-24T16:57:29.910862Z","level":"info","event":"│ …          ┆            ┆ 40c…      ┆        ┆   ┆           ┆           ┆           ┆           │","logger":"task.stdout"}
+{"timestamp":"2026-04-24T16:57:29.911181Z","level":"info","event":"│ 1361efb903 ┆ mipasajefy ┆ cbf1c8b09 ┆ 122.62 ┆ … ┆ inf       ┆ inf       ┆ 2011      ┆ 3.0000e34 │","logger":"task.stdout"}
+{"timestamp":"2026-04-24T16:57:29.911454Z","level":"info","event":"│ 8c0fa6a4bd ┆            ┆ cd5b54941 ┆        ┆   ┆           ┆           ┆           ┆           │","logger":"task.stdout"}
+{"timestamp":"2026-04-24T16:57:29.911683Z","level":"info","event":"│ 41e36502bd ┆            ┆ 6d49d220a ┆        ┆   ┆           ┆           ┆           ┆           │","logger":"task.stdout"}
+{"timestamp":"2026-04-24T16:57:29.912207Z","level":"info","event":"│ …          ┆            ┆ 40c…      ┆        ┆   ┆           ┆           ┆           ┆           │","logger":"task.stdout"}
+{"timestamp":"2026-04-24T16:57:29.912519Z","level":"info","event":"│ 30e7595ecf ┆ mipasajefy ┆ cbf1c8b09 ┆ 55.75  ┆ … ┆ inf       ┆ inf       ┆ 2180      ┆ inf       │","logger":"task.stdout"}
+{"timestamp":"2026-04-24T16:57:29.914631Z","level":"info","event":"│ bf20df46a1 ┆            ┆ cd5b54941 ┆        ┆   ┆           ┆           ┆           ┆           │","logger":"task.stdout"}
+{"timestamp":"2026-04-24T16:57:29.915137Z","level":"info","event":"│ 95f15c7a6f ┆            ┆ 6d49d220a ┆        ┆   ┆           ┆           ┆           ┆           │","logger":"task.stdout"}
+{"timestamp":"2026-04-24T16:57:29.915504Z","level":"info","event":"│ …          ┆            ┆ 40c…      ┆        ┆   ┆           ┆           ┆           ┆           │","logger":"task.stdout"}
+{"timestamp":"2026-04-24T16:57:29.915755Z","level":"info","event":"└────────────┴────────────┴───────────┴────────┴───┴───────────┴───────────┴───────────┴───────────┘","logger":"task.stdout"}
+{"timestamp":"2026-04-24T16:57:29.990024Z","level":"info","event":"[SAVE] Parquet guardado en s3://bck-bronze/master/data_prueba_tecnica.parquet","logger":"task.stdout"}
+{"timestamp":"2026-04-24T16:57:29.990810Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":229}
